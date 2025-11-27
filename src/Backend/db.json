@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "id": "f346",
+      "username": "Shri Krishna",
+      "email": "shiv@gmail.com",
+      "password": "999",
+      "confirmPassword": "999",
+      "emp_id": "1",
+      "isAuthenticated": false,
+      "userImage": "https://img.freepik.com/free-vector/blue-circle-with-white-user_78370-4707.jpg",
+      "address": {
+        "street": "",
+        "landmark": "",
+        "area": "",
+        "city": "",
+        "state": "",
+        "country": "",
+        "pincode": ""
+      },
+      "dob": "",
+      "mobile": "",
+      "gender": ""
+    },
+    {
+      "id": "b229",
+      "username": "shyam",
+      "email": "shyam@gmail.com",
+      "password": "8080",
+      "emp_id": "1761832479258",
+      "isAuthenticated": false,
+      "userImage": "https://img.freepik.com/free-vector/blue-circle-with-white-user_78370-4707.jpg",
+      "address": {
+        "street": "",
+        "landmark": "",
+        "area": "",
+        "city": "",
+        "state": "",
+        "country": "",
+        "pincode": ""
+      },
+      "dob": "",
+      "mobile": "",
+      "gender": ""
+    },
+    {
+      "id": "2150",
+      "username": "babu",
+      "email": "babubhaiya@gmail.com",
+      "password": "888",
+      "emp_id": "1761833102491",
+      "isAuthenticated": false,
+      "userImage": "https://img.freepik.com/free-vector/blue-circle-with-white-user_78370-4707.jpg",
+      "address": {
+        "street": "",
+        "landmark": "",
+        "area": "",
+        "city": "",
+        "state": "",
+        "country": "",
+        "pincode": ""
+      },
+      "dob": "",
+      "mobile": "",
+      "gender": ""
+    },
+    {
+      "id": "d875",
+      "username": "Shivam Sharma",
+      "email": "shivamsharmaofficial09@gmail.com",
+      "password": "111",
+      "emp_id": "1761841586256",
+      "isAuthenticated": false,
+      "userImage": "https://img.freepik.com/free-vector/blue-circle-with-white-user_78370-4707.jpg",
+      "address": {
+        "street": "",
+        "landmark": "",
+        "area": "",
+        "city": "",
+        "state": "",
+        "country": "",
+        "pincode": ""
+      },
+      "dob": "",
+      "mobile": "",
+      "gender": ""
+    }
+  ]
+}
